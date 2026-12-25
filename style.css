@@ -14,3 +14,13 @@
 .pager .dot.done{background:var(--green)}
 #dots{gap:9px}
 @media(max-width:560px){.pager>button{padding:9px;font-size:13px;white-space:nowrap}#dots{max-width:130px}.quiztop{flex-wrap:wrap}}
+#modes{display:flex;gap:6px;margin-top:26px;flex-wrap:wrap}
+#modes button{border:1px solid var(--line);background:white;color:var(--ink);font:inherit;font-size:14px;padding:8px 13px;border-radius:6px;cursor:pointer}
+#modes [aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.assignment-list{margin-top:16px}
+.option:disabled{cursor:default;opacity:1}
+.option b{margin-left:auto}
+.verdict,.hint{padding:12px 16px;border-radius:6px;margin-top:14px}
+.good,.hint,.option.correct b{color:#215e42;background:#edf4ed}
+.bad,.option.wrong b{color:#993d2f;background:#fbefeb}
+@media(max-width:460px){#modes button{font-size:13px;padding:8px 7px}}

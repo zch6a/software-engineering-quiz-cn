@@ -1,5 +1,3 @@
-# Software engineering multiple-choice practice
+# 软件工程刷题练习
 
-A Chinese-language static quiz page covering 160 multiple-choice questions grouped by assignment. The page supports single and multiple select, progress navigation, score review, and question figures.
-
-Published with GitHub Pages.
+10 份作业，共 160 道选择题和 60 道判断题。支持按作业和题型练习、即时判题、交卷回顾和浏览器本地错题重练。作业 6 使用参考答案。
